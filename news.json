@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "items": [
+    {"id": "update-08", "date": "2026-12-22", "kind": "Update", "title": "Update 08, and a launcher",
+     "text": "The launcher downloads the game and updates it for you. New in 08: trees that grow back, workbench and furnace menus, a spit you build by hand, beds at the inn, and a jail that holds you.",
+     "url": "changelog.html#update-08"},
+    {"id": "trees", "date": "2026-12-22", "kind": "Play in the browser", "title": "New trees",
+     "text": "The box trees are gone. Trees now have roots, bark, real branches and proper leaves, and the trunk, stump and logs all match. In the browser now, and in the next Windows update.",
+     "url": "play/"},
+    {"id": "browser-night", "date": "2026-12-22", "kind": "Play in the browser", "title": "Stars, a real bar, and an older forest",
+     "text": "New in the browser version: a night sky with stars and a few rare moons, a better camp, fires that burn you, a bar in the inn, dogs you can train, and giant tree stumps. It also updates itself now.",
+     "url": "play/"},
+    {"id": "phone-build", "date": "2026-12-22", "kind": "Play in the browser", "title": "The phone version works now",
+     "text": "New touch controls and menus, and it runs about four times faster in testing. Single-player only.",
+     "url": "play/"},
+    {"id": "roadmap", "date": "2026-12-22", "kind": "Roadmap", "title": "The roadmap is up",
+     "text": "It's a small 3D valley. Solid means it's in the game, see-through means it's planned. There's a normal list too.",
+     "url": "roadmap/"},
+    {"id": "update-07", "date": "2026-12-22", "kind": "Update", "title": "Update 07, and a new name",
+     "text": "Castle World is now Ash & Bell. A palace you can walk through, taverns, brewing, better fighting, and servers you run yourself.",
+     "url": "changelog.html#update-07"},
+    {"id": "update-05", "date": "2026-12-21", "kind": "Update", "title": "Update 05",
+     "text": "Town councils, watch duty and raids, five great houses, a six-layer mine, dams, and a very large flying machine.",
+     "url": "changelog.html#update-05"}
+  ]
+}
