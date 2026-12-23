@@ -94,3 +94,6 @@ input:not([type=radio]), textarea, select { font: inherit; color: var(--cream); 
   .wrap, .page { padding-left: 18px; padding-right: 18px; }
 }
 @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+.post { background: var(--ink2); border-block: 1px solid var(--line); } .post p { max-width: 38em; }
+.sign { display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: center; margin-top: 18px; } .sign label { flex-basis: 100%; color: var(--cream); font-weight: 700; }
+.sign input[type=email] { flex: 1 1 260px; max-width: 420px; padding: 12px 14px; font: inherit; color: var(--cream); background: var(--ink); border: 1px solid var(--line); border-radius: 3px; } .sign .go { font: inherit; font-weight: 700; padding: 12px 20px; } .sign input:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
