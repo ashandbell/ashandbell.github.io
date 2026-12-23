@@ -101,21 +101,21 @@ window.ROADMAP = {
       ['plan', 'Pick up a hurt friend and carry them out'],
       ['plan', 'A saw for two, and loads too heavy for one'],
       ['plan', 'Shared keys for houses and chests']]},
-    {id: 'talk', name: 'Within Earshot', status: 'plan', hook: 'Say it to their face. They have to be near enough to hit you, though.', items: [
-      ['plan', 'Local chat: only the people standing near you can read it'],
-      ['plan', 'Voice chat that fades with distance. Whisper in a cellar, bellow across a field'],
-      ['plan', 'Heads that bob a little when their owner is talking, so you know who to blame']]},
-    {id: 'friends', name: 'The Split Penny', status: 'plan', hook: 'Cut a coin in two. Keep half. Now they can always find you.', items: [
-      ['plan', 'A friends list you make in person: snap a penny with somebody and each of you keeps half'],
-      ['plan', 'See which server a friend is on, and go straight there'],
-      ['plan', 'Private letters between friends, wherever you both are'],
-      ['plan', 'Hide where you are, or take your half back, whenever you like'],
-      ['plan', 'Report a player from inside the game. A real person, the one who made it, reads every report and decides']]},
-    {id: 'exchange', name: 'The Grand Weighhouse', status: 'plan', hook: 'Four hundred turnips, one buyer, no questions.', items: [
-      ['plan', 'One market for every player on a server: post what you are selling, or what you want and what you will pay'],
-      ['plan', 'Offers that go on trading while you are off fighting something'],
-      ['plan', 'A board of what things really sold for, so prices are made by players and not by us'],
-      ['plan', 'Reasons to be a miner, a smith, a farmer or a crook, because somebody will buy it']]},
+    {id: 'talk', name: 'Within Earshot', status: 'done', hook: 'Say it to their face. They have to be near enough to hit you, though.', items: [
+      ['done', 'Local chat: only the people standing near you can read it'],
+      ['done', 'Voice chat that fades with distance. Whisper in a cellar, bellow across a field'],
+      ['done', 'Heads that bob a little when their owner is talking, so you know who to blame']]},
+    {id: 'friends', name: 'The Split Penny', status: 'done', hook: 'Cut a coin in two. Keep half. Now they can always find you.', items: [
+      ['done', 'A friends list you make in person: snap a penny with somebody and each of you keeps half'],
+      ['done', 'See which server a friend is on, and go straight there'],
+      ['done', 'Private letters between friends, wherever you both are'],
+      ['done', 'Hide where you are, or take your half back, whenever you like'],
+      ['done', 'Report a player from inside the game. A real person, the one who made it, reads every report and decides']]},
+    {id: 'exchange', name: 'The Grand Weighhouse', status: 'done', hook: 'Four hundred turnips, one buyer, no questions.', items: [
+      ['done', 'One market for every player on a server: post what you are selling, or what you want and what you will pay'],
+      ['done', 'Offers that go on trading while you are off fighting something'],
+      ['done', 'A board of what things really sold for, so prices are made by players and not by us'],
+      ['done', 'Reasons to be a miner, a smith, a farmer or a crook, because somebody will buy it']]},
     {id: 'magic', name: 'A Better Tower for Pell', status: 'idea', hook: 'Every spell is two words. Every spell leaves soot.', items: [
       ['idea', 'Four doing-words and four things make sixteen spells: Throw Ember, Hold Bell, Wake Root, Hide Dust'],
       ['idea', 'Magic covers you in soot. Too much and there is An Incident'],
