@@ -14,7 +14,7 @@ window.Valley = (() => {
     magic: [-114, 6, 11, 33, 62, 42], cards: [-100, 56, 12, 15, 34, 14], paddock: [-62, 97, 14, 13, 48, -24], races: [114, -8, 11, 5.4, 24, -34], tailor: [84, 64, 10, 14, 42, 34],
     hiring: [116, 38, 9, 10, 32, -32], incident: [98, -48, 10, 20, 46, -28],
     trouble: [46, -39, 10, 9, 35, 18, 12], relics: [25, -66, 9, 8.4, 25, 24, 18], memories: [-2, -72, 10, 7.4, 25, -62, -58], together: [-32, 106, 10, 5, 26, 14, 8],
-    underworld: [-106, -30, 11, 12, 40, 38, 32], wounds: [-60, -103, 11, 13, 42, 22, 18], painter: [90, -78, 11, 17, 41, -24, -20]};
+    underworld: [-106, -30, 11, 12, 40, 38, 32], wounds: [-60, -103, 11, 13, 42, 22, 18], painter: [90, -78, 11, 17, 41, -24, -20], cult: [-95, -73, 11, 13, 40, 24, 16]};
   const SPARE = [[20, -98], [118, 66], [96, 88]];   // used for new areas that have no model yet
 
   // ---------------------------------------------------------------- land
@@ -416,6 +416,14 @@ window.Valley = (() => {
       // the sitters
       b.cyl('stone', 4, -.2, 5, 1, .85, 1.5, 9, S.pale); const h = hen(g, 4, 5, 2, true); h.position.y = 1.3; folk(g, {ghost: 1, outfit: 'iron_mail', hair: 'hair_short', face: 'face_30', anim: 'Dance_Loop'}, 6.4, 4.2, -.9); folk(g, {ghost: 1, outfit: 'peasant_dress', female: true, hair: 'hair_long', face: 'face_25', anim: 'Idle_Talking_Loop'}, 1.8, 6, -.2);
       put(g, 'bucket', -4.2, 5, 3, 0, 0, true); put(g, 'bucket', -4.9, 4, 3, 1, 0, true); b.cyl('flat', -4.2, .5, 5, .34, .34, .1, 8, [1.2, .3, .25]);
+    },
+    cult(g, b) {
+      // a hall with no windows, a ring of candles, and everybody very pleased to see you
+      b.box('stone', 0, -.6, -4.4, 8.6, 1.2, 6.6, S.stone); b.box('plaster', 0, .6, -4.4, 8, 4, 6, S.cream); for (const x of [-4, -2, 2, 4]) b.box('plank', x, .6, -1.36, .26, 4, .16, S.oak); b.gable('roof', 0, 4.6, -4.4, 9.4, 4.6, 7.2, [.7, .62, .78], 'plaster'); door(b, 0, .6, -1.32, 1.6, 2.7);
+      b.box('plank', 0, 8.9, -4.4, .2, 1.8, .2, S.oak);
+      for (let i = 0; i < 9; i++) { const a = i / 9 * TAU, x = Math.cos(a) * 4.3, z = 4.2 + Math.sin(a) * 3.4; b.cyl('cloth', x, 0, z, .13, .15, .5, 6, S.cream); b.box('ember*1.6', x, .52, z, .1, .2, .1, [1, .75, .4], 1); }
+      const faces = ['face_04', 'face_13', 'face_30', 'face_40', 'face_01']; for (let i = 0; i < 5; i++) { const a = Math.PI * (1.08 + i * .21), x = Math.cos(a) * 2.7, z = 4.2 + Math.sin(a) * 2.2; folk(g, {ghost: 1, outfit: 'noble_robe', hood: [.36, .2, .42], face: faces[i], anim: i === 2 ? 'Idle_Talking_Loop' : undefined}, x, z, Math.atan2(-x, 4.2 - z)); }
+      fires.push({at: [g, 0, 1.6, 4], reach: 11});
     },
     spare(g, b) { b.box('plank', 0, 0, 0, .3, 3.4, .3, S.oak); b.box('plank', .3, 2.2, .2, 3, .9, .14, S.pale); }
   };
