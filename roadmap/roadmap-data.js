@@ -6,7 +6,7 @@
    fresh: true  marks something that arrives with the next update rather than the last public download.
    A new area with a new id gets a plain signpost until someone builds it a landmark in valley.js. */
 window.ROADMAP = {
-  updated: '23 December 2026',
+  updated: '26 December 2026',
   next: '', // name of the coming update, e.g. 'Co-op Update 08'; needed as soon as any line is marked fresh
   play: 'https://ashandbell.github.io/download.html',
   areas: [
@@ -148,6 +148,9 @@ window.ROADMAP = {
       ['plan', 'Robes, rites, and a building with no windows'],
       ['plan', 'Neighbours who notice, and a Hold that sends somebody to ask'],
       ['plan', 'Nobody has to. You can also just grow turnips']]},
+    {id: 'block', name: 'The Auction Block', status: 'plan', hook: 'There are people in this valley who are bought and sold.', items: [
+      ['plan', 'Slavers and markets where slaves can be bought'],
+      ['plan', 'Prejudice between the six peoples, and between them and ordinary folk. Some doors shut because of what you are']]},
     {id: 'tailor', name: 'Thimble & Daughters', status: 'idea', hook: 'Dress like a duke, smell like a mine.', items: [
       ['done', 'New armour, coats, gowns, cloaks, rings, necklaces and a mask, fitted to every people'],
       ['idea', 'Hats, spectacles, belts, tattoos and layered cloaks'],
